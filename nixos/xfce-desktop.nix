@@ -34,8 +34,8 @@
     pkgs.picom
     pkgs.ristretto
     pkgs.spectrwm
+    pkgs.xfce4-clipman-plugin
     pkgs.xfce4-whiskermenu-plugin
-
   ];
 
   fonts.packages = [
