@@ -1,0 +1,39 @@
+{ pkgs, ... }:
+
+{
+	environment.systemPackages = with pkgs; [
+		alejandra
+		bat
+		btop
+		brave-origin
+		calcurse
+		discord
+		dust
+		easytag
+		eza
+		fastfetch
+		ffmpeg
+		flac
+		gammastep
+		git
+		gnome-disk-utility
+		impression
+		lollypop
+		micro
+		mpv
+		poppler
+		qbittorrent
+		rhythmbox
+		rofi
+		sox
+		termdown
+		thunderbird
+		trash-cli
+		unzip
+		xz
+		yazi
+		zathura
+		zathuraPkgs.zathura_pdf_mupdf
+		zip
+	];
+}
