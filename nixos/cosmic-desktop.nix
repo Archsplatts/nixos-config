@@ -24,6 +24,9 @@
  	 })
  	 pkgs.alacritty
      pkgs.catppuccin-papirus-folders
+     pkgs.file-roller
+     pkgs.galculator
+     pkgs.tumbler
     ];
 
     fonts.packages = with pkgs; [
