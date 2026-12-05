@@ -1,0 +1,125 @@
+@import "colors.css";
+
+* {
+    font-family: UbuntuMono Nerd Font, Font Awesome;
+    font-size: 16px;
+    font-weight: 600;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(30,30,46,0.9);
+}
+
+#workspaces button {
+	border-radius: 4px;
+    color: @overlay1;
+    margin: 4px 2px;
+	min-width: 18px;
+    padding: 0 5px;
+    padding-right: 5px;
+}
+
+#workspaces button:nth-child(1).active {
+	color: @blue;
+}
+
+#workspaces button:nth-child(2).active {
+	color: @lavender;
+}
+
+#workspaces button:nth-child(3).active {
+	color: @blue;
+}
+
+#workspaces button:nth-child(4).active {
+	color: @mauve;
+}
+
+#workspaces button.urgent {
+    color: @red;
+}
+
+#window {
+	color: @subtext1;
+}
+
+#tray {
+	padding: 0 5px;
+}
+
+#tray menu {
+    background: @base;
+    border: 2px solid @surface0;
+    border-radius: 8px;
+	font-size: 10px;
+    padding: 6px;
+}
+
+#tray menu menuitem {
+    background: transparent;
+	border-radius: 6px;
+    color: @text;
+	margin: 2px 0;
+    padding: 6px 10px;
+}
+
+#tray menu menuitem:hover {
+    background: transparent;
+    color: @blue;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+    background: @mantle;
+}
+
+#pulseaudio {
+	color: @teal;
+	font-size: 20px;
+	padding-left: 5px;
+	padding-right: 11px;
+}
+
+#pulseaudio.muted {
+    color: @red;
+}
+
+#network {
+	color: @blue;
+	padding-left: 6px;
+	padding-right: 4px;
+}
+
+#network.disconnected {
+	color: @red;
+}
+
+#clock {
+	color: @subtext1;
+	padding: 0 5px;
+}
+
+tooltip {
+    background: @base;
+    border: 1px solid @surface1;
+    border-radius: 6px;
+}
+
+tooltip label {
+    color: @text;
+    margin: 4px;
+    padding: 4px;
+}
+
+label:focus {
+    background: @mantle;
+}
+
+#workspaces,#window,#custom-updates,#pulseaudio,#disk,#network,#clock {
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}

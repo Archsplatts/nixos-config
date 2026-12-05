@@ -1,0 +1,18 @@
+{
+	"disk#ssd": {
+		"format": "󰋊 {percentage_used}%",
+		"warning": 70,
+		"critical": 80,
+		"tooltip": false,
+		"on-click": "foot --hold dust"
+	},
+
+	"disk#hdd": {
+			"format": "<span color='#f38ba8'>󰋊 HDD</span> {percentage_used}%",
+			"warning": 70,
+			"critical": 80,
+			"tooltip": false,
+			"on-click": "thunar /run/media/bloodsplatts/Sauvegarde",
+		"path": "/run/media/bloodsplatts/Sauvegarde"
+	}
+}

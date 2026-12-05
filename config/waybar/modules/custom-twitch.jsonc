@@ -1,0 +1,15 @@
+{
+	"custom/twitch": {
+	        "format": "{icon}",
+	        "interval": 300,
+	        "return-type": "json",
+    		"format-icons": {
+        		"live": "",
+        		"offline": ""
+        	},
+        	"exec": "$HOME/.scripts/twitch",
+        	"tooltip": true,
+        	"tooltip-format": "{tooltip}",
+	        "on-click": "xdg-open https://twitch.tv/directory/following"
+	    }
+}

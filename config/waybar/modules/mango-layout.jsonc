@@ -1,0 +1,13 @@
+{
+	"mango/layout": {
+		"format": "[]",
+    	"format-T": "  T",         
+    	"format-CT": "",       
+    	"format-RT": "",       
+    	"format-VT": "",       
+    	"format-S": "",         
+    	"format-VS": " ",        
+    	"format-DW": "  D",        
+    	"tooltip": false
+	}
+}	

@@ -1,0 +1,12 @@
+{
+"mango/window": {
+	"format": "{title}",
+	"rewrite": {
+		"Authentication required": "",
+		"foot": ""
+	},
+	"icon": true,
+	"icon-size": 18,
+	"max-length": 50
+	}
+}

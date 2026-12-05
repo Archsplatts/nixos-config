@@ -1,0 +1,16 @@
+# --- Colors --- #
+background-color=#1e1e2eD9
+border-color=#1e1e2e
+text-color=#cdd6f4
+progress-color=over #313244
+
+# --- General --- #
+border-radius=4
+font=UbuntuNerdFont 11
+default-timeout=5000
+icons=1
+icon-path=/nix/store/l49vlyfa47c0dvbwc5g0b208k56p6kik-papirus-icon-theme-20260801/share/icons/Papirus-Dark
+layer=overlay
+
+[urgency=high]
+border-color=#fab387
