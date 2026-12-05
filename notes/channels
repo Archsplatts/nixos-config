@@ -1,0 +1,14 @@
+# ─── Channel 27.05 ────────────────────────────────
+# 1. Remplacer le canal
+sudo nix-channel --add https://channels.nixos.org/nixos-27.05 nixos
+
+# 2. Télécharger le nouveau canal
+sudo nix-channel --update
+
+# 3. Rebuild
+sudo nixos-rebuild switch --upgrade
+
+# ─── Home manager ─────────────────────────────────
+sudo nix-channel --add https://github.com/nix-community/home-manager/archive/release-26.11.tar.gz home-manager
+sudo nix-channel --update   
+nix-shell '<home-manager>' -A install
