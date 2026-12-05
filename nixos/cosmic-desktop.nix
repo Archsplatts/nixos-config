@@ -33,7 +33,9 @@
     ];
     
 	# ─── Zsh ────────────────────────────────────────────────
-	programs.zsh = {
+	programs.starship.enable = true;
+
+    programs.zsh = {
 	  enable = true;
 	  enableCompletion = true;
 	  autosuggestions.enable = true;
