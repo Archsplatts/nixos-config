@@ -42,6 +42,7 @@ mkdir -p "$HOME/.config"
 mkdir -p "$HOME/.local/share/applications"
 mkdir -p "$HOME/.scripts"
 mkdir -p "$HOME/Notes"
+mkdir -p "$HOME/Images/Captures"
 mkdir -p "$HOME/Images/Wallpapers"
 
 cd "$HOME/nixos-config/"
