@@ -32,7 +32,8 @@
       flavor = "mocha";
       accent = "blue";
     })
-	pkgs.catppuccin-papirus-folders
+    pkgs.bibata-cursors	
+    pkgs.catppuccin-papirus-folders
     pkgs.cliphist
     pkgs.file-roller
     pkgs.flameshot
