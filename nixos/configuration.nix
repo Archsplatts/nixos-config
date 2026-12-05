@@ -33,7 +33,7 @@
   
   # ─── Système ────────────────────────────────────────────
   nixpkgs.config.allowUnfree = true;
-  nix.settings.experimental-features = ["nix-command"];
+  nix.settings.experimental-features = ["nix-command" "flakes"];
   security.sudo.extraConfig = "Defaults pwfeedback";   
   system.stateVersion = "26.11";
 
