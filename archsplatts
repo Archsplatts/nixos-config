@@ -44,11 +44,13 @@ mkdir -p "$HOME/.scripts"
 mkdir -p "$HOME/Notes"
 mkdir -p "$HOME/Images/Wallpapers"
 
-cp -r "$HOME/nixos-config/config"/* "$HOME/.config/"
-cp -r "$HOME/nixos-config/notes"/* "$HOME/Notes/"
-cp -r "$HOME/nixos-config/scripts"/* "$HOME/.scripts/"
-cp "$HOME/nixos-config/snowflakes.jpg" "$HOME/Images/Wallpapers/"
-cp "$HOME/nixos-config/zshrc" "$HOME/.zshrc"
+cd "$HOME/nixos-config/"
+
+cp -r "config"/* "$HOME/.config/"
+cp -r "notes"/* "$HOME/Notes/"
+cp -r "scripts"/* "$HOME/.scripts/"
+cp "snowflakes.jpg" "$HOME/Images/Wallpapers/"
+cp "zshrc" "$HOME/.zshrc"
 
 chmod u+x "$HOME/.config/rofi/scripts"/*
 chmod u+x "$HOME/.scripts"/*
