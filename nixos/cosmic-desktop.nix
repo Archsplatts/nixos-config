@@ -22,7 +22,8 @@
  				tweaks = ["normal"];
  				variant = "mocha";
  	 })
- 	pkgs.catppuccin-papirus-folders
+ 	 pkgs.alacritty
+     pkgs.catppuccin-papirus-folders
     ];
 
     fonts.packages = with pkgs; [
