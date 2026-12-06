@@ -22,7 +22,7 @@ Super+h
 foot -e micro
 Super+w
 
-cosmic-settings
+foot -e yazi $HOME/.config/
 Super+c
 
 .config/rofi/scripts/web-menu
