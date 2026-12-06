@@ -6,6 +6,7 @@
 }
 
 configuration {
+    click-to-exit: false;
     display-drun: " ";
     display-run: " ";
     disable-history: true;
