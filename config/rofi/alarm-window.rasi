@@ -1,6 +1,7 @@
 @import "themes/catppuccin-default"
 
 configuration {
+    click-to-exit: false;
     font: "UbuntuNerd Font Medium 14";
     hover-select: true;
     me-accept-entry: "MousePrimary";
