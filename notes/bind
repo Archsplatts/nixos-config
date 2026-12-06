@@ -1,0 +1,29 @@
+brave-origin https://search.brave.com/ask
+Super+a 
+
+.config/rofi/scripts/alarm-window
+Super+Shift+a
+
+thunar
+Super+e
+
+.scripts/update
+Super+u
+
+.config/rofi/scripts/powermenu
+Super+p
+
+rofi -show drun -config .config/rofi/gnome-menu.rasi
+Super+d
+
+.config/rofi/scripts/help
+Super+h
+
+foot -e micro
+Super+w
+
+cosmic-settings
+Super+c
+
+.config/rofi/scripts/web-menu
+Super+b
