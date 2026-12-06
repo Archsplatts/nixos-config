@@ -40,6 +40,7 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 
 mkdir -p "$HOME/.config"
 mkdir -p "$HOME/.local/share/applications"
+mkdir -p "$HOME/.opt"
 mkdir -p "$HOME/.scripts"
 mkdir -p "$HOME/Notes"
 mkdir -p "$HOME/Images/Captures"
