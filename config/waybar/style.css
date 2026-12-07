@@ -15,7 +15,6 @@ window#waybar { background: rgba(30,30,46,1); }
     background: transparent;
 	border-radius: 4px;
     color: @overlay1;
-    margin: 4px 2px;
 	min-width: 18px;
     padding: 0 5px;
 }
