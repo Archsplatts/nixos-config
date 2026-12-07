@@ -1,19 +1,15 @@
 @import "colors.css";
 
 * {
-    font-family: UbuntuMono Nerd Font, Font Awesome;
+    font-family: UbuntuMono Nerd Font;
     font-weight: 600;
     min-height: 0;
-    padding: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
 }
 
-window#waybar {
-    background: rgba(30,30,46,1);
-}
+window#waybar { background: rgba(30,30,46,1); }
 
-#workspaces {
-	font-size: 18px;
-}
+#workspaces,#custom-twitch.live,#network { font-size: 18px; }
 
 #workspaces button {
     background: transparent;
@@ -24,43 +20,28 @@ window#waybar {
     padding: 0 5px;
 }
 
-#workspaces button:nth-child(1).active {
-	color: @maroon;
-}
+#workspaces button:nth-child(1).active { color: @maroon; }
 
-#workspaces button:nth-child(2).active {
-	color: @lavender;
-}
+#workspaces button:nth-child(2).active { color: @lavender; }
 
-#workspaces button:nth-child(3).active {
-	color: @blue;
-}
+#workspaces button:nth-child(3).active { color: @blue; }
 
-#workspaces button:nth-child(4).active {
-	color: @yellow;
-}
+#workspaces button:nth-child(4).active { color: @yellow; }
 
-#workspaces button.urgent {
-    background: transparent;
-    color: @red;
-}
+#workspaces button.urgent { color: @red; }
 
-#window {
+#window,#clock {
 	color: @subtext1;
 	font-size: 16px;
+	padding: 0 5px;
 }
 
 #custom-twitch.live {
 	color: @mauve;
-	font-size: 18px;
-	padding-left: 6px;
-	padding-right: 12px;
-	padding-top: 3px;
+	padding: 3px 12px 0 6px;
 }
 
-#tray {
-	padding: 0 5px;
-}
+#tray { padding: 0 5px; }
 
 #tray menu {
     background: @base;
@@ -95,32 +76,17 @@ window#waybar {
 #pulseaudio {
 	color: @teal;
 	font-size: 20px;
-	padding-left: 6px;
-	padding-right: 12px;
-	padding-top: 2px;
+	padding: 2px 12px 0 6px;
 }
 
-#pulseaudio.muted {
-    color: @red;
-}
+#pulseaudio.muted { color: @red; }
 
 #network {
 	color: @blue;
-	font-size: 18px;
-	padding-left: 6px;
-	padding-right: 4px;
-	padding-top: 2px;
+	padding: 2px 4px 0 6px;
 }
 
-#network.disconnected {
-	color: @red;
-}
-
-#clock {
-	color: @subtext1;
-	font-size: 16px;
-	padding: 0 5px;
-}
+#network.disconnected { color: @red; }
 
 tooltip {
     background: @base;
@@ -135,10 +101,6 @@ tooltip label {
     padding: 4px;
 }
 
-label:focus {
-    background: @mantle;
-}
+label:focus { background: @mantle; }
 
-#workspaces,#tray,#custom-twitch,#pulseaudio,#clock,#network,#taskbar {
-	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
-}
+tooltip, #tray menu { text-shadow: none; }
