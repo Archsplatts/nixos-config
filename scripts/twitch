@@ -1,0 +1,34 @@
+#!/bin/bash
+CHANNELS=("" "")
+live=()
+STATE_FILE="${XDG_CACHE_HOME:-$HOME/.cache}/twitch_live_state"
+mkdir -p "$(dirname "$STATE_FILE")"
+touch "$STATE_FILE"
+
+for ch in "${CHANNELS[@]}"; do
+  body='{"query":"query($login: String!) { user(login: $login) { stream { id } } }","variables":{"login":"'"$ch"'"}}'
+  resp=$(curl -s -X POST "https://gql.twitch.tv/gql" \
+    -H "Client-Id: kimne78kx3ncx6brgo4mv6wki5h1ko" \
+    -H "Content-Type: application/json" \
+    -d "$body")
+  if echo "$resp" | grep -q '"stream":{"id"'; then
+    live+=("$ch")
+
+    if ! grep -qx "$ch" "$STATE_FILE"; then
+      notify-send -i gnome-twitch "$ch est en live" "https://twitch.tv/$ch"
+    fi
+  fi
+done
+
+printf '%s\n' "${live[@]}" > "$STATE_FILE"
+
+if [ ${#live[@]} -gt 0 ]; then
+  tooltip=""
+  for c in "${live[@]}"; do
+    tooltip+="• $c\\n"
+  done
+  tooltip=${tooltip%\\n}
+  echo "{\"text\":\"${#live[@]}\",\"alt\":\"live\",\"class\":\"live\",\"tooltip\":\"$tooltip\"}"
+else
+  echo "{\"text\":\"\",\"alt\":\"offline\",\"class\":\"offline\",\"tooltip\":\"Aucune chaîne en live\"}"
+fi
