@@ -31,18 +31,14 @@ element selected normal, element selected active {
     text-color: @blue;
 }
 
-element-icon {
-    size: 30px;
-}
+element-icon { size: 30px; }
 
 element-text {
     background-color: inherit;
     text-color: inherit;
 }
 
-inputbar {
-    enabled: false;
-}
+inputbar { enabled: false; }
 
 listview {
     border: 0;
