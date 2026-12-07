@@ -76,9 +76,7 @@ listview {
     spacing: 8px;
 }
 
-mainbox {
-    padding: 14px;
-}
+mainbox { padding: 14px; }
 
 message {
     background-color: @surface1;
@@ -87,9 +85,7 @@ message {
     margin: 12px 0 0;
 }
 
-prompt {
-    text-color: #cdd6f4;
-}
+prompt { text-color: #cdd6f4; }
 
 textbox {
     padding: 8px 24px;
