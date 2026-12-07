@@ -5,27 +5,21 @@ configuration {
     font: "UbuntuNerd Font 13";
 }
 
-element-text {
-    text-color: inherit;
-}
+element-text { text-color: inherit; }
 
 element alternate normal {
     background-color: transparent;
     text-color: @text;
 }
 
-element normal normal {
-    background-color: transparent;
-}
+element normal normal { background-color: transparent; }
 
 element selected normal, element selected active {
     background-color: inherit;
     text-color: @text;
 }
 
-inputbar {
-    enabled: false;
-}
+inputbar { enabled: false; }
 
 listview {
     border: 0;
@@ -36,9 +30,7 @@ listview {
     spacing: 6px;
 }
 
-mainbox {
-    padding: 14px;
-}
+mainbox { padding: 14px; }
 
 window {
     background-color: rgba(30,30,46,0.90);
