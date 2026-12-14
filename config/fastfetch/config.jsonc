@@ -56,9 +56,7 @@
 		{
 		    "type": "os",
 		    "key": "╭─ ", 
-		    "keyColor": "green",
-		    "format": "NixOS"
-		    
+		    "keyColor": "green"
 		},
 		{
 		    "type": "kernel",
@@ -84,12 +82,12 @@
 		{
 		    "type": "terminal",
 		    "key": "├─ ",
-		    "keyColor": "green",
+		    "keyColor": "green"
 		},
 		{
 		    "type": "wm",
 		    "key": "╰─ ",
-		    "keyColor": "green",
+		    "keyColor": "green"
 		},
 		{
 		  "type": "custom",
