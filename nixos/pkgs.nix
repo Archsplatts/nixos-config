@@ -22,6 +22,7 @@
 		micro
 		mpv
 		poppler
+		protonup-rs
 		qbittorrent
 		rhythmbox
 		rofi
