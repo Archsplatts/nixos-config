@@ -16,6 +16,8 @@ alias update="sudo nixos-rebuild switch --upgrade"
 #   UTILS
 alias batz="bat $HOME/.zshrc"
 alias c="clear"
+alias cdc="yazi $HOME/.config/"
+alias cds="yazi $HOME/.scripts/"
 alias cdt="cd $HOME/Téléchargements"
 alias conf="micro /etc/nixos/configuration.nix"
 alias ff="fastfetch"
