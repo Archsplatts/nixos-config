@@ -52,6 +52,7 @@ cp -r "config"/* "$HOME/.config/"
 cp -r "notes"/* "$HOME/Notes/"
 cp -r "scripts"/* "$HOME/.scripts/"
 cp "snowflakes.jpg" "$HOME/Images/Wallpapers/"
+cp xfce4-keyboard-shortcuts.xml "$HOME/.config/xfce4/xfconf/xfce-perchannel-xml/"
 cp "zshrc" "$HOME/.zshrc"
 
 chmod u+x "$HOME/.config/rofi/scripts"/*
