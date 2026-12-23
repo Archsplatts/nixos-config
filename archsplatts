@@ -54,6 +54,7 @@ cp -r "scripts"/* "$HOME/.scripts/"
 cp "snowflakes.jpg" "$HOME/Images/Wallpapers/"
 cp "zshrc" "$HOME/.zshrc"
 
+chmod u+x "$HOME/.config/mango/autostart"
 chmod u+x "$HOME/.config/rofi/scripts"/*
 chmod u+x "$HOME/.scripts"/*
 
