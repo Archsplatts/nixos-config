@@ -27,12 +27,14 @@ echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━
 
 mkdir -p "$HOME/Documents"
 sudo cp "/etc/nixos/configuration.nix" "$HOME/Documents/"
+echo
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}II.Copie des fichiers nix${NC}"
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
 
 sudo cp -r "$HOME/nixos-config/nixos"/* "/etc/nixos/"
+echo
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}III.Copie des dotfiles${NC}"
@@ -57,6 +59,7 @@ cp "zshrc" "$HOME/.zshrc"
 chmod u+x "$HOME/.config/mango/autostart"
 chmod u+x "$HOME/.config/rofi/scripts"/*
 chmod u+x "$HOME/.scripts"/*
+echo
 
 echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
 echo -e "${JAUNE}IV.Génération de la configuration${NC}"
@@ -66,9 +69,11 @@ sudo nixos-rebuild switch
 
 cd "$HOME"
 rm -rf "$HOME/nixos-config"
+echo
 
 echo -e "${VERT}╔════════════════════════════════════════╗${NC}"
 echo -e "${VERT}║  Installation terminée avec succès !   ║${NC}"
 echo -e "${VERT}╚════════════════════════════════════════╝${NC}\n"
 
 echo -e "${JAUNE}⚠ Veuillez redémarrer votre système pour appliquer tous les changements.${NC}\n"
+echo
