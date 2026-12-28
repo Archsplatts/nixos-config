@@ -18,27 +18,19 @@ echo -e "${VERT}                              ▀                          ${NC}
 echo -e "${JAUNE}Bienvenue dans le script de configuration Archsplatts NixOS!${NC}\n"
 
 if [ -t 0 ]; then
-    read -p "Appuyez sur Entrée pour continuer... "
+    read -p "Appuyez sur Entrée pour continuer..."; echo
 fi   
 
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}I.Sauvegarde de configuration.nix${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+echo -e "${JAUNE}>>> Sauvegarde de configuration.nix${NC}\n"
 
 mkdir -p "$HOME/Documents"
-sudo cp "/etc/nixos/configuration.nix" "$HOME/Documents/"
-echo
+sudo cp "/etc/nixos/configuration.nix" "$HOME/Documents/"; echo
 
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}II.Copie des fichiers nix${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+echo -e "${JAUNE}>>> Copie des fichiers nix${NC}\n"
 
-sudo cp -r "$HOME/nixos-config/nixos"/* "/etc/nixos/"
-echo
+sudo cp -r "$HOME/nixos-config/nixos"/* "/etc/nixos/"; echo
 
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}III.Copie des dotfiles${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+echo -e "${JAUNE}>>> Copie des dotfiles${NC}\n"
 
 mkdir -p "$HOME/.config"
 mkdir -p "$HOME/.local/share/applications"
@@ -61,19 +53,13 @@ chmod u+x "$HOME/.config/rofi/scripts"/*
 chmod u+x "$HOME/.scripts"/*
 echo
 
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}"
-echo -e "${JAUNE}IV.Génération de la configuration${NC}"
-echo -e "${JAUNE}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━${NC}\n"
+echo -e "${JAUNE}>>> Génération de la configuration${NC}\n"
 
 sudo nixos-rebuild switch
 
 cd "$HOME"
-rm -rf "$HOME/nixos-config"
-echo
+rm -rf "$HOME/nixos-config"; echo
 
-echo -e "${VERT}╔════════════════════════════════════════╗${NC}"
-echo -e "${VERT}║  Installation terminée avec succès !   ║${NC}"
-echo -e "${VERT}╚════════════════════════════════════════╝${NC}\n"
+echo -e "${VERT}>>> Installation terminée avec succès!${NC}\n"
 
-echo -e "${JAUNE}⚠ Veuillez redémarrer votre système pour appliquer tous les changements.${NC}\n"
-echo
+echo -e "${JAUNE}  Redémarrer le système pour appliquer tous les changements.${NC}\n"
